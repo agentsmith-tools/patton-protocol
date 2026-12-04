@@ -205,3 +205,7 @@ the skill, one run per cell and no baseline, so they show what one worker did.
 ## License
 
 [MIT](LICENSE)
+
+---
+
+To cite this project: Rotariu, V. (2026). *Patton Protocol* [Computer software]. <https://github.com/agentsmith-tools/patton-protocol>
